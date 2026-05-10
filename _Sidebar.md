@@ -19,6 +19,23 @@
 - [Roadmap](roadmap)
 - [Architecture decisions](Architecture-decisions)
 
+<details>
+<summary>Browse all ADRs</summary>
+
+<!-- ADR-LIST-START -->
+- [0001 — Record architecture decisions in this directory](0001-record-architecture-decisions)
+- [0002 — Layer three open data sources with explicit priority order](0002-multi-source-lookup-priority)
+- [0003 — Click for the CLI; uv for dependency management](0003-click-and-uv-for-cli-tooling)
+- [0004 — On-disk response cache with mtime TTL + sticky URL overrides](0004-disk-cache-with-mtime-ttl-and-overrides)
+- [0005 — ReportLab + `BinderLayout` dataclass for PDF presets](0005-reportlab-with-binderlayout-dataclass)
+- [0006 — A single `Row` shape feeds every output writer](0006-row-as-shared-output-shape)
+- [0007 — FastAPI backend + Server-Sent Events for streaming lookup results](0007-fastapi-and-sse-for-streaming-results)
+- [0008 — Two-pass stable sort for compound row ordering](0008-two-pass-stable-sort-for-row-ordering)
+- [0009 — `docs/` is the source of truth; the GitHub Wiki is a mirror](0009-docs-as-source-with-wiki-sync)
+<!-- ADR-LIST-END -->
+
+</details>
+
 ### Contributing
 
 - [Guide](contributing)
