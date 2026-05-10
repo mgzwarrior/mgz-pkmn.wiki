@@ -11,19 +11,19 @@ not just the shape.
 
 | # | Title | Status | Date |
 |---|---|---|---|
-| [0001](0001-record-architecture-decisions.md) | Record architecture decisions in this directory | Accepted | 2026-05-09 |
-| [0002](0002-multi-source-lookup-priority.md) | Layer three open data sources with explicit priority order | Accepted | 2026-05-09 |
-| [0003](0003-click-and-uv-for-cli-tooling.md) | Click for the CLI; uv for dependency management | Accepted | 2026-05-09 |
-| [0004](0004-disk-cache-with-mtime-ttl-and-overrides.md) | On-disk response cache with mtime TTL + sticky URL overrides | Accepted | 2026-05-09 |
-| [0005](0005-reportlab-with-binderlayout-dataclass.md) | ReportLab + `BinderLayout` dataclass for PDF presets | Accepted | 2026-05-09 |
-| [0006](0006-row-as-shared-output-shape.md) | A single `Row` shape feeds every output writer | Accepted | 2026-05-09 |
-| [0007](0007-fastapi-and-sse-for-streaming-results.md) | FastAPI backend + Server-Sent Events for streaming lookup results | Accepted | 2026-05-09 |
-| [0008](0008-two-pass-stable-sort-for-row-ordering.md) | Two-pass stable sort for compound row ordering | Accepted | 2026-05-09 |
-| [0009](0009-docs-as-source-with-wiki-sync.md) | `docs/` is the source of truth; the GitHub Wiki is a mirror | Accepted | 2026-05-09 |
+| [0001](0001-record-architecture-decisions) | Record architecture decisions in this directory | Accepted | 2026-05-09 |
+| [0002](0002-multi-source-lookup-priority) | Layer three open data sources with explicit priority order | Accepted | 2026-05-09 |
+| [0003](0003-click-and-uv-for-cli-tooling) | Click for the CLI; uv for dependency management | Accepted | 2026-05-09 |
+| [0004](0004-disk-cache-with-mtime-ttl-and-overrides) | On-disk response cache with mtime TTL + sticky URL overrides | Accepted | 2026-05-09 |
+| [0005](0005-reportlab-with-binderlayout-dataclass) | ReportLab + `BinderLayout` dataclass for PDF presets | Accepted | 2026-05-09 |
+| [0006](0006-row-as-shared-output-shape) | A single `Row` shape feeds every output writer | Accepted | 2026-05-09 |
+| [0007](0007-fastapi-and-sse-for-streaming-results) | FastAPI backend + Server-Sent Events for streaming lookup results | Accepted | 2026-05-09 |
+| [0008](0008-two-pass-stable-sort-for-row-ordering) | Two-pass stable sort for compound row ordering | Accepted | 2026-05-09 |
+| [0009](0009-docs-as-source-with-wiki-sync) | `docs/` is the source of truth; the GitHub Wiki is a mirror | Accepted | 2026-05-09 |
 
 ## Adding a new ADR
 
-1. Copy [`template.md`](template.md) to the next number:
+1. Copy [`template.md`](template) to the next number:
    `cp template.md NNNN-short-title-in-kebab-case.md`.
 2. Fill it in. Keep it tight — most ADRs in this repo are 50–100 lines.
 3. Add a row to the index table above (preserve numeric order).

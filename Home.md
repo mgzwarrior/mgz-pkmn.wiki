@@ -29,7 +29,7 @@ point — start there, then drill into a topic below.
 
 | Page | What's in it |
 |---|---|
-| [Architecture decisions](adr/) | The load-bearing decisions behind the codebase, recorded as ADRs (one decision per file, dated, with alternatives). |
+| [Architecture decisions](Architecture-decisions) | The load-bearing decisions behind the codebase, recorded as ADRs (one decision per file, dated, with alternatives). |
 | [Roadmap](roadmap) | V1 polish items + V2 directions, organized by project area. |
 
 ## Contributing

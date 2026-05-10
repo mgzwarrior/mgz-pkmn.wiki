@@ -31,7 +31,7 @@ auto-generated mirror. The
 workflow runs on every push to `main` that touches `docs/**`, mirrors
 the directory's contents into the Wiki repo, and rewrites intra-doc
 links so they resolve in the Wiki's flat namespace
-(e.g. `[link](cli.md)` → `[link](cli)` in the mirror).
+(e.g. `[link](cli)` → `[link](cli)` in the mirror).
 
 `docs/README.md` becomes `Home.md` in the Wiki via a simple rename in
 the workflow.

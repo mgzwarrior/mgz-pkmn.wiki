@@ -22,8 +22,8 @@ from prose docs and from code.
 
 Record load-bearing architecture decisions as numbered Markdown files in
 [`docs/adr/`](.). Each ADR follows the lightweight Nygard template in
-[`template.md`](template.md): Status, Context, Decision, Consequences,
-Alternatives. The directory's own [`README.md`](README.md) is the index
+[`template.md`](template): Status, Context, Decision, Consequences,
+Alternatives. The directory's own [`README.md`](Architecture-decisions) is the index
 and the contributor guide.
 
 The retroactive ADRs that ship in the initial set (0002 through 0009)
