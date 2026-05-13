@@ -32,6 +32,7 @@
 - [0007 — FastAPI backend + Server-Sent Events for streaming lookup results](0007-fastapi-and-sse-for-streaming-results)
 - [0008 — Two-pass stable sort for compound row ordering](0008-two-pass-stable-sort-for-row-ordering)
 - [0009 — `docs/` is the source of truth; the GitHub Wiki is a mirror](0009-docs-as-source-with-wiki-sync)
+- [0010 — Single unified GitHub Project with per-area views](0010-unified-project-with-area-views)
 <!-- ADR-LIST-END -->
 
 </details>
