@@ -22,6 +22,7 @@ not just the shape.
 | [0009](0009-docs-as-source-with-wiki-sync) | `docs/` is the source of truth; the GitHub Wiki is a mirror | Accepted | 2026-05-09 |
 | [0010](0010-unified-project-with-area-views) | Single unified GitHub Project with per-area views | Accepted | 2026-05-12 |
 | [0011](0011-marketing-site-stack) | Marketing site under `site/` (Astro + Tailwind, Cloudflare Pages) | Accepted | 2026-05-16 |
+| [0012](0012-open-core-architecture) | Open-core architecture for a paid Vendor tier | Proposed | 2026-05-16 |
 
 ## Adding a new ADR
 
