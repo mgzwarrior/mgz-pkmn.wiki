@@ -16,6 +16,7 @@ point — start there, then drill into a topic below.
 | [PDF binder](binder-pdf) | Standard 3×3 (placeholder cards) and condensed 6×4 (visual scan) layouts. |
 | [Checklist PDF](checklist) | Front-of-binder checklist output and how `--sort` shapes its order. |
 | [Cache](cache) | Disk cache layout, TTLs, URL overrides, and when to use `--no-cache` / `--clear-cache`. |
+| [Accessibility](accessibility) | What we commit to, how we enforce it (axe-core in CI + live-browser scan), keyboard reference, and how to add new UI without regressing. |
 | [Deployment](deployment) | Production recipes: Render, Docker, env vars, reverse-proxy config. |
 
 ## Sub-project docs (co-located with code)
