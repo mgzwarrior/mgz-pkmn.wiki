@@ -36,6 +36,7 @@
 - [0010 — Single unified GitHub Project with per-area views](0010-unified-project-with-area-views)
 - [0011 — Marketing site under `site/` (Astro + Tailwind, Cloudflare Pages)](0011-marketing-site-stack)
 - [0012 — Open-core architecture for a paid Vendor tier](0012-open-core-architecture)
+- [0013 — SQLite + Alembic persistent store for runs, collections, and wishlists](0013-sqlite-persistence-for-runs-collections-wishlists)
 <!-- ADR-LIST-END -->
 
 </details>
