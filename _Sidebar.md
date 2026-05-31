@@ -37,6 +37,10 @@
 - [0011 — Marketing site under `site/` (Astro + Tailwind, Cloudflare Pages)](0011-marketing-site-stack)
 - [0012 — Open-core architecture for a paid Vendor tier](0012-open-core-architecture)
 - [0013 — SQLite + Alembic persistent store for runs, collections, and wishlists](0013-sqlite-persistence-for-runs-collections-wishlists)
+- [0014 — Buttondown for newsletter / email subscriptions](0014-buttondown-for-email-subscriptions)
+- [0015 — Tally for marketing surveys (with a Buttondown migration clause)](0015-tally-for-surveys)
+- [0016 — Production deployment topology — Cloudflare Pages + Render](0016-deployment-topology)
+- [0017 — Tropical design system — sun + palm + coconut, paired light/dark tokens](0017-tropical-design-system)
 <!-- ADR-LIST-END -->
 
 </details>
