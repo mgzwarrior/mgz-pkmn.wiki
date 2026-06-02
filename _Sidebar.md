@@ -41,6 +41,7 @@
 - [0015 — Tally for marketing surveys (with a Buttondown migration clause)](0015-tally-for-surveys)
 - [0016 — Production deployment topology — Cloudflare Pages + Render](0016-deployment-topology)
 - [0017 — Tropical design system — sun + palm + coconut, paired light/dark tokens](0017-tropical-design-system)
+- [0018 — split lookup cache into structural + volatile slices with stale-while-revalidate on pricing](0018-structural-vs-volatile-cache-with-swr)
 <!-- ADR-LIST-END -->
 
 </details>
