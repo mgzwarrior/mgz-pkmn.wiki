@@ -43,6 +43,10 @@
 - [0017 — Tropical design system — sun + palm + coconut, paired light/dark tokens](0017-tropical-design-system)
 - [0018 — split lookup cache into structural + volatile slices with stale-while-revalidate on pricing](0018-structural-vs-volatile-cache-with-swr)
 - [0019 — Hosted-demo identity and auth posture](0019-hosted-demo-identity-and-auth)
+- [0020 — eBay as a first-class pricing source](0020-ebay-pricing-source)
+- [0021 — First-class TCGPlayer pricing via the TCGPlayer API](0021-tcgplayer-first-class-pricing)
+- [0022 — Structured query DSL with dual-mode + smart auto-detect](0022-query-dsl)
+- [0023 — Source ensemble for pricing display (with user-selectable preferences)](0023-source-ensemble-pricing)
 <!-- ADR-LIST-END -->
 
 </details>
