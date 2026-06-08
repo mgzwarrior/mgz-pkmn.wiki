@@ -47,6 +47,7 @@
 - [0021 — First-class TCGPlayer pricing via the TCGPlayer API](0021-tcgplayer-first-class-pricing)
 - [0022 — Structured query DSL with dual-mode + smart auto-detect](0022-query-dsl)
 - [0023 — Source ensemble for pricing display (with user-selectable preferences)](0023-source-ensemble-pricing)
+- [0024 — Wire up `anthropics/claude-code-action` for `@claude` PR review](0024-claude-review-github-action)
 <!-- ADR-LIST-END -->
 
 </details>
