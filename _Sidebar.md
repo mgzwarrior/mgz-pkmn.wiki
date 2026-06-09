@@ -48,6 +48,7 @@
 - [0022 — Structured query DSL with dual-mode + smart auto-detect](0022-query-dsl)
 - [0023 — Source ensemble for pricing display (with user-selectable preferences)](0023-source-ensemble-pricing)
 - [0024 — Wire up `anthropics/claude-code-action` for `@claude` PR review](0024-claude-review-github-action)
+- [0025 — Collections data model rework — separate-but-linked wishlists, promoted card identity, lifecycle as data, first-class snapshots](0025-collections-data-model-rework)
 <!-- ADR-LIST-END -->
 
 </details>
