@@ -50,6 +50,7 @@
 - [0024 — Wire up `anthropics/claude-code-action` for `@claude` PR review](0024-claude-review-github-action)
 - [0025 — Collections data model rework — separate-but-linked wishlists, promoted card identity, lifecycle as data, first-class snapshots](0025-collections-data-model-rework)
 - [0026 — Source export colors from a parity-tested tropical palette module](0026-tropical-export-palette)
+- [0027 — Default card quick actions for wanted and owned cards](0027-default-card-quick-actions)
 <!-- ADR-LIST-END -->
 
 </details>
