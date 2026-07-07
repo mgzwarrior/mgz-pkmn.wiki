@@ -53,6 +53,7 @@
 - [0026 — Source export colors from a parity-tested tropical palette module](0026-tropical-export-palette)
 - [0027 — Default card quick actions for wanted and owned cards](0027-default-card-quick-actions)
 - [0028 — Resend for newsletter subscriptions + a reason-branched welcome automation](0028-resend-for-subscriptions-and-automations)
+- [0029 — Sealed items as parallel tables, condition as per-copy rows](0029-sealed-items-and-per-copy-condition)
 <!-- ADR-LIST-END -->
 
 </details>
